@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">Boston Housing model evaluation code and results</title>
+  <desc id="description">Python evaluation metrics for a Gradient Boosting regression model, with R squared, RMSE, and MAE from a held-out test set.</desc>
+  <rect width="1200" height="760" fill="#f4f6f8"/>
+  <text x="68" y="90" fill="#152840" font-family="Arial, sans-serif" font-size="34" font-weight="700">MODEL EVALUATION</text>
+  <text x="68" y="132" fill="#526171" font-family="Arial, sans-serif" font-size="19">Gradient Boosting Regressor | held-out test set</text>
+  <rect x="68" y="176" width="1064" height="350" rx="14" fill="#17212b"/>
+  <circle cx="100" cy="211" r="7" fill="#e76f51"/>
+  <circle cx="124" cy="211" r="7" fill="#e9c46a"/>
+  <circle cx="148" cy="211" r="7" fill="#2a9d8f"/>
+  <text x="96" y="270" fill="#8ecae6" font-family="monospace" font-size="21">from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error</text>
+  <text x="96" y="322" fill="#f1faee" font-family="monospace" font-size="21">r2 = r2_score(y_test, y_pred)</text>
+  <text x="96" y="365" fill="#f1faee" font-family="monospace" font-size="21">rmse = mean_squared_error(y_test, y_pred) ** 0.5</text>
+  <text x="96" y="408" fill="#f1faee" font-family="monospace" font-size="21">mae = mean_absolute_error(y_test, y_pred)</text>
+  <text x="96" y="470" fill="#a8dadc" font-family="monospace" font-size="20">R2: 0.8999 | RMSE: 2.71 | MAE: 1.92</text>
+  <rect x="68" y="566" width="1064" height="124" rx="12" fill="#ffffff" stroke="#d7dee5" stroke-width="2"/>
+  <text x="96" y="612" fill="#152840" font-family="Arial, sans-serif" font-size="22" font-weight="700">Test-set results (target and errors are in $1,000s)</text>
+  <text x="96" y="650" fill="#334155" font-family="Arial, sans-serif" font-size="19">R2 = 0.8999 (89.99% of target variance explained)   |   RMSE = 2.71   |   MAE = 1.92</text>
+  <text x="68" y="730" fill="#526171" font-family="Arial, sans-serif" font-size="16">R2 is a regression score, not classification accuracy. Results depend on this dataset and test split.</text>
+</svg>

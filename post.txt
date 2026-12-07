@@ -1,0 +1,25 @@
+I’m excited to share a project I built: a Boston Housing Price Predictor 🏠📊
+
+This project uses a Gradient Boosting Regressor to estimate a home-value prediction from 13 input features. I also built a Flask web app where users can enter the feature values and get a prediction.
+
+On the held-out test set, the model achieved an R² score of 0.8999 (89.99% of target variance explained), with an RMSE of 2.71 and MAE of 1.92. The target and errors are measured in thousands of dollars. For a regression model, R² is the appropriate score to report rather than classification accuracy.
+
+The project gave me hands-on practice with:
+• Cleaning and preprocessing data, including handling missing values
+• Training and evaluating a regression model
+• Exploring actual vs. predicted values, residuals, and feature importance
+• Connecting a machine-learning model to a simple web interface with Flask
+
+I’ve included screenshots of the app and model evaluation plots. This is an educational project using the historical Boston Housing dataset, so its predictions should not be treated as current real-estate valuations.
+
+I’m continuing to build my skills in machine learning and Python, and I’d be glad to hear your feedback.
+
+#MachineLearning #Python #Flask #DataScience #ScikitLearn #Regression #PortfolioProject
+
+Project visuals to attach:
+1. UI screenshot: static/predictor-ui.png
+2. Example prediction result: static/prediction-result.png
+3. Model evaluation code and metrics: static/model-metrics-code.png (SVG source: static/model-metrics-code.svg)
+4. Actual vs. predicted plot: model/actual_vs_predicted_gb.png
+5. Feature importance plot: model/feature_importances_gb.png
+6. Residual distribution plot: model/residuals_distribution_gb.png
